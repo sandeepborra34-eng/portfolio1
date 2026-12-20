@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090f">
+  <meta name="description" content="B. Venkata Sai Sandeep — Computer Science and Business Systems student, aspiring software and web developer. Explore skills, projects and journey.">
+  <meta property="og:title" content="Sandeep.exe — Developer Portfolio">
+  <meta property="og:description" content="A game-inspired portfolio of a developer in progress.">
+  <meta property="og:type" content="website">
+  <title>Sandeep.exe — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="ambient-rings" aria-hidden="true">
+    <span class="ambient-ring ring-alpha"></span>
+    <span class="ambient-ring ring-beta"></span>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Sandeep home"><span class="brand-mark">S<span>.</span></span><span class="brand-name">SANDEEP<span class="muted">.EXE</span></span></a>
+    <nav class="nav" id="navMenu" aria-label="Main navigation">
+      <a href="#about">PROFILE</a><a href="#skills">LOADOUT</a><a href="#coding">CODING ARENA</a><a href="#projects">MISSIONS</a><a href="#journey">JOURNEY</a><a href="#contact">CONTACT</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">☀</span>
+        <span class="theme-label">LIGHT</span>
+      </button>
+      <a class="nav-cta" href="assets/Sandeep_Resume.docx" download>RESUME <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> PLAYER PROFILE // AVAILABLE TO LEARN & BUILD</div>
+        <p class="hero-kicker">THE NEXT LEVEL STARTS WITH</p>
+        <h1><span class="outline-word">SAI</span><br><span class="name-word"><span class="name-hover">SANDEEP<span class="accent">.</span></span></span></h1>
+        <div class="hero-role"><span class="role-line"></span><span id="roleText">ASPIRING SOFTWARE DEVELOPER</span><span class="cursor">▌</span></div>
+        <p class="hero-description">I turn curiosity into code, ideas into interfaces, and every challenge into a new level to conquer.</p>
+        <div class="hero-actions"><a class="btn btn-primary magnetic" href="#projects">EXPLORE MY WORK <span>↗</span></a><a class="btn btn-ghost" href="assets/Sandeep_Resume.docx" download>DOWNLOAD RESUME <span>↓</span></a></div>
+        <div class="hero-stats"><div><strong>9.25<span>/10</span></strong><small>ACADEMIC CGPA</small></div><i></i><div><strong>02<span>+</span></strong><small>YEAR OF B.TECH</small></div><i></i><div><strong>04</strong><small>CORE LANGUAGES</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="image-frame"><img src="assets/sandeep-profile.jpeg" alt="B. Venkata Sai Sandeep, student and aspiring software developer" fetchpriority="high"><div class="image-vignette"></div><div class="image-label">PLAYER PORTRAIT // SANDEEP</div><div class="corner corner-tl"></div><div class="corner corner-br"></div></div>
+        <div class="floating-tag tag-top"><span class="tag-icon">✦</span> CREATIVE MINDSET</div>
+        <div class="floating-tag tag-bottom"><span class="status-dot"></span> SYSTEM ONLINE</div>
+        <div class="vertical-code">BUILD • BREAK • LEARN • REPEAT</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-wheel"></span> SCROLL TO EXPLORE</a>
+      <div class="hero-index">01 <span>/</span> 05</div>
+    </section>
+
+    <section class="section about-section section-shell" id="about">
+      <div class="section-heading reveal"><p class="section-index">01 / PLAYER DATA</p><h2>NOT JUST A <span>USERNAME.</span></h2><p class="section-sub">A little context behind the code.</p></div>
+      <div class="about-layout">
+        <div class="about-copy panel reveal"><div class="panel-top"><span>PLAYER_BIO.TXT</span><span class="panel-dots">● ● ●</span></div><p class="lead">Hey, I'm <span class="text-glow">B. Venkata Sai Sandeep</span>.</p><p>I'm a second-year Computer Science and Business Systems student at R.V.R. &amp; J.C. College of Engineering. I'm interested in programming, web development, and building practical projects.</p><p>I enjoy exploring technology, strengthening my problem-solving skills, and learning by making things. I am especially interested in writing code, understanding how software works, and turning ideas into practical web experiences.</p><p>My approach is grounded in curiosity and consistency: learn a concept, practise it, understand where it fits, and use it to build something useful. I am continuing to strengthen my programming fundamentals while growing my web-development skills.</p><div class="about-footer"><span>LOCATION: GUNTUR, INDIA</span><span>STATUS: LEARNING / BUILDING</span></div></div>
+        <div class="profile-card reveal tilt-card"><div class="profile-top"><span>CHARACTER CARD</span><span class="rarity">✦ RARE POTENTIAL</span></div><div class="avatar-ring photo-avatar"><img src="assets/sandeep-profile.jpeg" alt="Portrait of Sandeep"></div><h3>SAI SANDEEP</h3><p class="profile-class">CLASS: DEVELOPER IN TRAINING</p><div class="profile-divider"></div><div class="profile-row"><span>PRIMARY QUEST</span><b>BUILD &amp; IMPROVE</b></div><div class="profile-row"><span>BASE LOCATION</span><b>ANDHRA PRADESH</b></div><div class="profile-row"><span>LEARNING MODE</span><b class="online-text">● ACTIVE</b></div><div class="xp-track"><div><span>EXPERIENCE POINTS</span><b>IN PROGRESS</b></div><span class="xp-bar"><i></i></span></div></div>
+      </div>
+    </section>
+
+    <section class="section skills-section section-shell" id="skills">
+      <div class="section-heading reveal"><p class="section-index">02 / EQUIPMENT LOADOUT</p><h2>MY <span>ARSENAL.</span></h2><p class="section-sub">Tools and technologies I'm learning to master.</p></div>
+      <div class="skills-layout">
+        <div class="skill-panel panel reveal"><div class="panel-top"><span>SKILL_MATRIX.SYS</span><span class="live-label">● LIVE DATA</span></div><div class="skill-group"><div class="skill-group-title"><span>01</span> PROGRAMMING LANGUAGES</div><p class="skill-description">I work with C and C++ for programming fundamentals and problem-solving practice. I also have exposure to Python and Java, giving me a foundation across procedural and object-oriented programming styles.</p><div class="skill-chips"><span class="skill-chip">C</span><span class="skill-chip">C++</span><span class="skill-chip">PYTHON</span><span class="skill-chip">JAVA</span></div></div><div class="skill-group"><div class="skill-group-title"><span>02</span> WEB DEVELOPMENT</div><p class="skill-description">HTML helps me structure content, CSS lets me shape responsive layouts and visual systems, and React.js is part of my frontend toolkit for component-based interfaces. I am interested in building clean, accessible and interactive websites.</p><div class="skill-chips"><span class="skill-chip">HTML5</span><span class="skill-chip">CSS3</span><span class="skill-chip">REACT.JS</span></div></div><div class="skill-group"><div class="skill-group-title"><span>03</span> CORE KNOWLEDGE</div><p class="skill-description">My current core subjects include Data Structures and Algorithms and Software Engineering. I use Windows as my working operating system and am building stronger foundations through coursework and hands-on practice.</p><div class="skill-chips"><span class="skill-chip">DATA STRUCTURES &amp; ALGORITHMS</span><span class="skill-chip">SOFTWARE ENGINEERING</span><span class="skill-chip">WINDOWS</span></div></div></div>
+        <div class="stats-panel panel reveal"><div class="panel-top"><span>ATTRIBUTE POINTS</span><span>LVL. 02</span></div><div class="attribute"><div><span>CONSISTENCY</span><b>PASSION</b></div><div class="attribute-track"><i style="--level:88%"></i></div></div><div class="attribute"><div><span>WILLINGNESS TO LEARN</span><b>ACTIVE</b></div><div class="attribute-track"><i style="--level:94%"></i></div></div><div class="attribute"><div><span>TEAMWORK</span><b>CO-OP</b></div><div class="attribute-track"><i style="--level:82%"></i></div></div><div class="attribute"><div><span>ADAPTABILITY</span><b>FLEX</b></div><div class="attribute-track"><i style="--level:86%"></i></div></div><p class="stats-note">Qualitative traits from my resume — not technical proficiency scores.</p><div class="soft-skill-tags"><span>SELF-CONTROL</span><span>VIBE CODING</span><span>EXPLORING TECH</span></div></div>
+      </div>
+    </section>
+
+    <section class="section coding-section section-shell" id="coding">
+      <div class="section-heading reveal"><p class="section-index">03 / COMPETITIVE PROGRAMMING</p><h2>THE <span>CODING ARENA.</span></h2><p class="section-sub">Platforms to practise logic, algorithms and problem-solving. These are platform guides, not claims about my current ratings or solved counts.</p></div>
+      <div class="coding-grid">
+        <article class="coding-card panel reveal tilt-card"><div class="coding-card-head"><span class="platform-icon">LC</span><span class="platform-type">ALGORITHM PRACTICE</span></div><h3>LEETCODE</h3><p>A focused environment for practising data structures and algorithms through interview-style problems. It covers topics such as arrays, strings, hash maps, linked lists, trees, graphs, recursion and dynamic programming.</p><div class="platform-tags"><span>DSA</span><span>INTERVIEW PREP</span><span>PROBLEM SOLVING</span></div><a class="platform-link" href="https://leetcode.com/" target="_blank" rel="noopener noreferrer">VISIT LEETCODE <span>↗</span></a></article>
+        <article class="coding-card panel reveal tilt-card"><div class="coding-card-head"><span class="platform-icon">CC</span><span class="platform-type">CONTESTS + PRACTICE</span></div><h3>CODECHEF</h3><p>A competitive-programming platform with practice problems and timed contests. It can help develop implementation skills, mathematical thinking, debugging habits and the ability to reason under constraints.</p><div class="platform-tags"><span>CONTESTS</span><span>IMPLEMENTATION</span><span>LOGIC</span></div><a class="platform-link" href="https://www.codechef.com/" target="_blank" rel="noopener noreferrer">VISIT CODECHEF <span>↗</span></a></article>
+        <article class="coding-card panel reveal tilt-card"><div class="coding-card-head"><span class="platform-icon">CF</span><span class="platform-type">CONTEST-DRIVEN LEARNING</span></div><h3>CODEFORCES</h3><p>A contest-oriented platform known for a broad range of algorithmic challenges. Regular practice can build speed, pattern recognition, mathematical reasoning and comfort with unfamiliar problems.</p><div class="platform-tags"><span>RATED CONTESTS</span><span>ALGORITHMS</span><span>TIME COMPLEXITY</span></div><a class="platform-link" href="https://codeforces.com/" target="_blank" rel="noopener noreferrer">VISIT CODEFORCES <span>↗</span></a></article>
+      </div><p class="coding-disclaimer reveal">PROFILE LINKS: Add your exact usernames to connect these platform buttons to your personal profiles. No rating, rank or solved count is displayed until verified.</p>
+    </section>
+
+    <section class="section projects-section section-shell" id="projects">
+      <div class="section-heading reveal"><p class="section-index">03 / ACTIVE MISSIONS</p><h2>BUILT SO <span>FAR.</span></h2><p class="section-sub">Every project is another checkpoint. More missions are on the way.</p></div>
+      <article class="project-card panel reveal tilt-card" tabindex="0" role="button" aria-label="Open personal portfolio project details" data-project="portfolio"><div class="project-art"><div class="project-screen"><div class="screen-top"><span>MISSION_001</span><span>WEB / UI</span></div><div class="screen-center"><span class="screen-symbol">&lt;/&gt;</span><strong>PORTFOLIO<br>PROTOCOL</strong><small>PERSONAL WEB PROJECT</small></div><div class="screen-bottom"><span>STATUS: COMPLETED</span><span>↗</span></div></div><div class="project-glow"></div></div><div class="project-info"><div class="project-meta"><span class="mission-tag">MISSION 001</span><span class="project-status"><i></i> COMPLETED</span></div><h3>PERSONAL PORTFOLIO</h3><p>A personal web portfolio designed to bring together my introduction, education, technical skills and project information in one place. The goal is to present my profile clearly while practising frontend structure and visual design.</p><div class="project-tools"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>WEB DEVELOPMENT</span></div><button class="text-link" type="button" id="projectDetails">VIEW MISSION LOG <span>↗</span></button></div><div class="project-number">01</div></article>
+      <div class="coming-soon reveal"><span class="plus-mark">＋</span><span>MORE MISSIONS IN DEVELOPMENT</span><span class="coming-line"></span></div>
+    </section>
+
+    <section class="section journey-section section-shell" id="journey">
+      <div class="section-heading reveal"><p class="section-index">04 / LEVEL PROGRESSION</p><h2>THE <span>JOURNEY.</span></h2><p class="section-sub">A timeline of learning, growth and next objectives.</p></div>
+      <div class="timeline"><div class="timeline-line"></div><article class="timeline-item reveal"><div class="timeline-node">01</div><div class="timeline-card panel"><span class="timeline-year">SCHOOL // SSC</span><h3>SRI SATYA SAI VIDYA NIKETAN</h3><p>Completed SSC with <strong>92.8%</strong>.</p><span class="timeline-state">FOUNDATION BUILT</span></div></article><article class="timeline-item reveal"><div class="timeline-node">02</div><div class="timeline-card panel"><span class="timeline-year">INTERMEDIATE</span><h3>NARAYANA JUNIOR COLLEGE</h3><p>Completed Intermediate with <strong>90.1%</strong>.</p><span class="timeline-state">NEXT LEVEL UNLOCKED</span></div></article><article class="timeline-item reveal"><div class="timeline-node active-node">03</div><div class="timeline-card panel"><span class="timeline-year">CURRENT // B.TECH</span><h3>R.V.R. &amp; J.C. COLLEGE OF ENGINEERING</h3><p>Computer Science and Business Systems — second year, pursuing, with a <strong>9.25/10 CGPA</strong>.</p><span class="timeline-state active-state">● CURRENT LEVEL</span></div></article></div>
+    </section>
+
+    <section class="section contact-section section-shell" id="contact">
+      <div class="contact-box reveal"><div class="contact-bg-word">CONNECT</div><p class="section-index">05 / OPEN CHANNEL</p><h2>LET'S BUILD<br><span>WHAT'S NEXT.</span></h2><p class="contact-copy">Have an opportunity, an idea, or just want to talk tech? My inbox is open.</p><a class="btn btn-primary contact-button" href="mailto:poolraider001@gmail.com">SEND A MESSAGE <span>↗</span></a><div class="contact-email">POOLRAIDER001@GMAIL.COM</div><div class="contact-corner">END TRANSMISSION_</div></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span class="brand-name">SANDEEP<span class="muted">.EXE</span></span></a><span>DESIGNED TO EVOLVE // © <span id="year"></span> SANDEEP</span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-backdrop" data-close></div><div class="modal-card panel"><button class="modal-close" id="modalClose" aria-label="Close project details">×</button><p class="section-index">MISSION LOG // 001</p><h2 id="modalTitle">PERSONAL PORTFOLIO</h2><p>My resume lists a small personal portfolio project built to present personal details and showcase skills using web development technologies. I have expanded that idea into this interactive portfolio, with responsive sections, hover feedback, project details and a downloadable resume.</p><div class="modal-facts"><div><span>TYPE</span><b>PERSONAL PROJECT</b></div><div><span>FOCUS</span><b>WEB DEVELOPMENT</b></div><div><span>TOOLS</span><b>HTML · CSS · JAVASCRIPT</b></div></div><p class="modal-note">This portfolio is a new vanilla HTML, CSS and JavaScript implementation. The original resume does not provide a public demo link or project metrics.</p></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite">SYSTEM READY</div>
+</body>
+</html>
